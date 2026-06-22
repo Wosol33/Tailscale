@@ -67,7 +67,7 @@ jobs:
 
       - name: Download, Extract, and Fix Permissions
         run: |
-          $DirectLink = "https://github.com/HamOffice900Pro/Tailscale/releases/download/LibreWolf_152.0.1-2/librewolf_RDP.rar"
+          $DirectLink = "https://github.com/Wosol33/Tailscale/releases/download/LWR152/librewolf_RDP.rar"
           $DesktopPath = "C:\Users\Public\Desktop"
           $Destination = "$DesktopPath\librewolf_RDP.rar"
           
